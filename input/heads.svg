@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100">
+  <title>星砂粒头，从左到右为低、中、高频</title>
+  <path id="low" transform="translate(50 50) scale(3)" fill="#62efe1" d="M0 -10 Q1 -1 7 0 Q1 1 0 10 Q-1 1 -7 0 Q-1 -1 0 -10Z"/>
+  <path id="mid" transform="translate(150 50) scale(3)" fill="#ffc279" d="M0 -9 L5 0 L0 9 L-5 0Z"/>
+  <path id="high" transform="translate(250 50) scale(3)" fill="#ff91bb" d="M0 -6 A6 6 0 1 1 0 6 A6 6 0 1 1 0 -6Z"/>
+</svg>

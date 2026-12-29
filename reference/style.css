@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font:15px "Microsoft YaHei","PingFang SC",sans-serif;background:#050815;color:#f7f8fc}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#191d37,transparent 77%)}
+main{width:min(1600px,96vw,calc((100dvh - 119px) * 16 / 9));position:relative}
+canvas{width:100%;height:auto;display:block;border-radius:15px 15px 0 0;touch-action:none}
+section,div,form,button{display:flex;align-items:center}
+section{background:#10172a;border-radius:0 0 15px 15px;padding:16px 2.7%;justify-content:space-between;flex-wrap:wrap;gap:12px}
+div,form{gap:7px}
+button,input{border:none;color:inherit;font:inherit;border-radius:8px;background:none}
+button{cursor:pointer;justify-content:center;padding:9px 12px;gap:7px;min-height:38px;white-space:nowrap}
+button:disabled{color:#798198;cursor:default}
+button:hover:enabled,#jump:hover,#save:hover{background:#303c55}
+:focus-visible{outline:2px solid #86ebdf;outline-offset:2px}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.switch{background:#080e1e;padding:4px;border-radius:10px;gap:2px;color:#afbdd6}
+.switch button{min-height:34px;padding:6px 16px}
+.switch button[aria-pressed=true]{background:#2a3d50;color:#91f0df}
+.transport button{padding:9px}
+.transport svg{width:21px;height:21px}
+#play{background:#89eada;color:#0a1527;width:46px;height:46px;border-radius:50%}
+#play:hover{background:#c0fff3}
+#play svg{fill:currentColor;stroke:none}
+label{color:#bbc4de;margin-right:4px}
+input{background:#080e1e;width:76px;text-align:center;font:17px Consolas,monospace;padding:8px;border:1px solid #323c54}
+#jump,#save{background:#212d46}
+form{position:relative}
+output{display:block;position:absolute;top:calc(100% + 2px);left:50%;transform:translateX(-50%);font-size:12px;line-height:16px;color:#ffcb92;white-space:nowrap}
+output:empty{display:none}
+@media(max-width:1050px),(max-height:669px){main{width:min(98vw,1050px)}section{justify-content:center;gap:8px 20px;padding:12px}button{padding:7px 9px}}
+@media(max-width:1050px),(max-height:669px){form:has(output:not(:empty)){margin-bottom:18px}}
+@media(max-width:640px){:root{font-size:14px}section{gap:6px}canvas{border-radius:8px 8px 0 0}}

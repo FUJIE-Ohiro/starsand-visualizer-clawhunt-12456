@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星砂下落谱</title>
+<link rel="stylesheet" href="reference/style.css">
+<main>
+  <canvas width="1600" height="900" aria-label="星砂粒子池。点击或拖动下方三行触发条定位。" tabindex="0"></canvas>
+  <section aria-label="预览控制">
+    <div class="switch">
+      <button id="main">主谱</button><button id="probe">校准谱</button>
+    </div>
+    <div class="transport">
+      <button id="prev" title="上一帧 (←)" aria-label="上一帧"><svg viewBox="0 0 24 24"><path d="M6 5v14M19 5 9 12l10 7Z"/></svg></button>
+      <button id="play" title="播放或暂停 (空格)" aria-label="播放"><svg viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z"/></svg></button>
+      <button id="next" title="下一帧 (→)" aria-label="下一帧"><svg viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7Z"/></svg></button>
+    </div>
+    <form>
+      <label for="frame">帧号</label>
+      <input id="frame" inputmode="numeric" autocomplete="off" value="144">
+      <button id="jump">定位</button>
+      <output role="status">载入中…</output>
+    </form>
+    <div class="actions">
+      <button id="undo" title="撤销 (Ctrl+Z)"><svg viewBox="0 0 24 24"><path d="M9 4 3 10l6 6M4 10h11a6 6 0 0 1 0 12"/></svg>撤销</button>
+      <button id="reset"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 8"/></svg>复位</button>
+      <button id="save"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 16v5h18v-5"/></svg>保存 PNG</button>
+    </div>
+  </section>
+</main>
+<script type="module" src="reference/app.js"></script>
+</html>
